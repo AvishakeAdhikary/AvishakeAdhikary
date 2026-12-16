@@ -12,10 +12,10 @@
 
 <p>
   <a href="https://www.youtube.com/@avishakeadhikary?sub_confirmation=1">
-    <img alt="YouTube Subscribers" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCyrsEA1N5eD68A554dIK17A?color=%23E05D44&label=SUBSCRIBE&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630" />
+    <img alt="Subscribe on YouTube" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/badge/SUBSCRIBE-@avishakeadhikary-E05D44?logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630" />
   </a>
   <a href="https://www.youtube.com/@avishakeadhikary">
-    <img alt="YouTube Views" title="YouTube channel views" src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCyrsEA1N5eD68A554dIK17A?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600" />
+    <img alt="Watch on YouTube" title="Watch my YouTube channel" src="https://custom-icon-badges.demolab.com/badge/YOUTUBE-Watch-E1AD0E?logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600" />
   </a>
   <a href="https://github.com/AvishakeAdhikary?tab=followers">
     <img alt="GitHub Followers" title="Follow me on GitHub" src="https://custom-icon-badges.demolab.com/github/followers/AvishakeAdhikary?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" />
@@ -24,7 +24,7 @@
     <img alt="GitHub Stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/AvishakeAdhikary?color=55960c&style=for-the-badge&labelColor=488207&logo=star" />
   </a>
   <a href="https://x.com/Avhishek007" target="_blank">
-    <img alt="X Followers" title="Follow me on X" src="https://img.shields.io/twitter/follow/Avhishek007?logo=x&style=for-the-badge" />
+    <img alt="Follow on X" title="Follow me on X" src="https://img.shields.io/badge/Follow-@Avhishek007-000000?logo=x&logoColor=white&style=for-the-badge" />
   </a>
 </p>
 
@@ -99,7 +99,7 @@ Research notes on machine learning, AI systems, and the math that makes them wor
 
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
